@@ -2521,6 +2521,91 @@ template {
     pointer-events: auto
 }
 
+/* Kitchen Configurator */
+
+.kitchen-configurator__items {
+    isolation: isolate;
+}
+
+.kitchen-configurator__badge::before {
+    content: "";
+    width: 0.6rem;
+    height: 0.6rem;
+    flex-shrink: 0;
+    background: #37cc8f;
+    border-radius: 50%;
+}
+
+.kitchen-configurator__color {
+    transition: box-shadow 0.2s ease;
+}
+
+.kitchen-configurator__color[data-select-color="white"] {
+    background: #f0eee5;
+}
+
+.kitchen-configurator__color[data-select-color="sage"] {
+    background: #748776;
+}
+
+.kitchen-configurator__color[data-select-color="navy"] {
+    background: #243953;
+}
+
+.kitchen-configurator__color[data-select-color="walnut"] {
+    background: #805b41;
+}
+
+.kitchen-configurator__color.is-active {
+    box-shadow: 0 0 0 2px #fff,
+                0 0 0 3px #37cc8f;
+}
+
+.kitchen-configurator__option {
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.kitchen-configurator__option::before {
+    content: "";
+    width: 1.2rem;
+    height: 1.2rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.kitchen-configurator__option[data-select-hardware="brass"]::before {
+    background: #b49a59;
+}
+
+.kitchen-configurator__option[data-select-hardware="black"]::before {
+    background: #222;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.kitchen-configurator__option[data-select-hardware="nickel"]::before {
+    background: #bfc2c3;
+}
+
+.kitchen-configurator__price,
+.kitchen-configurator__btn {
+    white-space: nowrap;
+}
+
+.kitchen-configurator__color:focus-visible,
+.kitchen-configurator__option:focus-visible {
+    outline: 2px solid #37cc8f;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kitchen-configurator__image,
+    .kitchen-configurator__color,
+    .kitchen-configurator__option {
+        transition: none;
+    }
+}
+
 .modal-model .w-embed.w-iframe {
     height: 100%;
     border-radius: 2rem;
