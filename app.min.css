@@ -2529,62 +2529,67 @@ template {
 
 .kitchen-configurator__badge::before {
     content: "";
-    width: 0.6rem;
-    height: 0.6rem;
+    width: 0.8rem;
+    height: 0.8rem;
     flex-shrink: 0;
     background: #37cc8f;
     border-radius: 50%;
 }
 
 .kitchen-configurator__color {
-    transition: box-shadow 0.2s ease;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: border-color 0.2s ease;
 }
 
 .kitchen-configurator__color[data-select-color="white"] {
-    background: #f0eee5;
+    background-color: #edede4;
 }
 
 .kitchen-configurator__color[data-select-color="sage"] {
-    background: #748776;
+    background-color: #73806e;
 }
 
 .kitchen-configurator__color[data-select-color="navy"] {
-    background: #243953;
+    background-color: #233144;
 }
 
 .kitchen-configurator__color[data-select-color="walnut"] {
-    background: #805b41;
-}
-
-.kitchen-configurator__color.is-active {
-    box-shadow: 0 0 0 2px #fff,
-                0 0 0 3px #37cc8f;
+    background-color: #805b41;
+    background-image: url("https://cdn.prod.website-files.com/6952b9bebcaee026f26ba657/6b1806231126f1a5140d4fb2_opt_Color_Walnut.png");
 }
 
 .kitchen-configurator__option {
-    transition: background 0.2s ease,
+    transition: background-color 0.2s ease,
                 color 0.2s ease;
 }
 
 .kitchen-configurator__option::before {
     content: "";
+    display: block;
     width: 1.2rem;
     height: 1.2rem;
     flex-shrink: 0;
+    box-sizing: border-box;
+    border: 1px solid transparent;
     border-radius: 50%;
 }
 
 .kitchen-configurator__option[data-select-hardware="brass"]::before {
-    background: #b49a59;
+    background-color: #c9a55c;
+    border-color: #b49656;
 }
 
 .kitchen-configurator__option[data-select-hardware="black"]::before {
-    background: #222;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    background-color: #1e1e1e;
+    border-color: #171717;
 }
 
 .kitchen-configurator__option[data-select-hardware="nickel"]::before {
-    background: #bfc2c3;
+    background-color: #c9ccd0;
+    border-color: #aaafb2;
 }
 
 .kitchen-configurator__price,
