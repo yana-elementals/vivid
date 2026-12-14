@@ -2790,6 +2790,28 @@ template {
         margin: 0 1.5rem
     }
 
+    .content-agriculture__images.mobile-slider .slick-list {
+        overflow: hidden !important;
+    }
+
+    .content-agriculture__images.mobile-slider .slick-track {
+        display: flex !important;
+        align-items: stretch;
+    }
+
+    .content-agriculture__images.mobile-slider .slick-slide {
+        display: block;
+        flex-shrink: 0;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    .content-agriculture__images.mobile-slider .slick-slide img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
     .modal-success.is-active {
         -webkit-box-align: center;
         -ms-flex-align: center;
