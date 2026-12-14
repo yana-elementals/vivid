@@ -2790,6 +2790,10 @@ template {
         margin: 0 1.5rem
     }
 
+    .content-agriculture__images.mobile-slider .slick-track .slick-slide{
+         margin: 0 1.5rem
+    }
+
     .content-agriculture__images.mobile-slider .slick-list {
         overflow: hidden !important;
     }
