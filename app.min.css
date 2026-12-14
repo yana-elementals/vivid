@@ -2799,13 +2799,6 @@ template {
         align-items: stretch;
     }
 
-    .content-agriculture__images.mobile-slider .slick-slide {
-        display: block;
-        flex-shrink: 0;
-        height: auto;
-        box-sizing: border-box;
-    }
-
     .content-agriculture__images.mobile-slider .slick-slide img {
         display: block;
         width: 100%;
