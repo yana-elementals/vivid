@@ -2798,9 +2798,9 @@ template {
          margin: 0 1.5rem
     }
 
-    /* .content-agriculture__images.mobile-slider .slick-list {
+    .content-agriculture__images.mobile-slider .slick-list {
         overflow: hidden !important;
-    } */
+    }
 
     .content-agriculture__images.mobile-slider .slick-track {
         display: flex !important;
