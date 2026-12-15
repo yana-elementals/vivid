@@ -3406,4 +3406,132 @@ path[fill="rgb(241,244,248)"] {
     display: none!important
 }
 
+ /* Agriculture slider */
+  .how-it-works__items.agriculture-slider {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: calc(1040px + 10rem);
+    min-width: 0;
+    margin: 0 auto;
+    cursor: grab;
+  }
+
+  .agriculture-slider .slick-list {
+    overflow: hidden !important;
+    margin: 0 -5rem;
+    padding: 0 5rem 4rem 5rem !important;
+
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 4rem,
+      #000 calc(100% - 4rem),
+      transparent
+    );
+
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 4rem,
+      #000 calc(100% - 4rem),
+      transparent
+    );
+  }
+
+  .agriculture-slider .slick-list.dragging {
+    cursor: grabbing;
+  }
+
+  .agriculture-slider .slick-track {
+    display: flex !important;
+    align-items: stretch;
+  }
+
+  .agriculture-slider .how-it-works-item.slick-slide {
+    display: flex !important;
+    flex-shrink: 0;
+    height: auto;
+    margin: 0 5rem;
+    box-sizing: border-box;
+    user-select: none;
+  }
+
+  /* Pagination */
+  .agriculture-slider .slick-dots {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+  }
+
+  .agriculture-slider .slick-dots li {
+    position: relative;
+    width: 0.8rem;
+    height: 0.8rem;
+    padding: 0;
+    margin: 0;
+  }
+
+  .agriculture-slider .slick-dots li button {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    background: #e3e5fa;
+    border-radius: 50%;
+    font-size: 0;
+    cursor: pointer;
+  }
+
+  .agriculture-slider .slick-dots li.slick-active button {
+    background: #37cc8f;
+  }
+
+  /* Tablet */
+  @media (max-width: 767px) {
+    .agriculture-slider .slick-list {
+      margin: 0 -3rem;
+      padding: 0 1.5rem 3rem 1.5rem !important;
+
+      -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 3rem,
+        #000 calc(100% - 3rem),
+        transparent
+      );
+
+      mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 3rem,
+        #000 calc(100% - 3rem),
+        transparent
+      );
+    }
+
+    .agriculture-slider .how-it-works-item.slick-slide {
+      margin: 0 1.5rem;
+      height: 100%;
+    }
+  }
+
+  /* Mobile */
+  @media (max-width: 479px) {
+    .agriculture-slider .slick-list {
+      padding-bottom: 3rem !important;
+    }
+  }
+
 /*# sourceMappingURL=app.css.map */
