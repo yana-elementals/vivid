@@ -3407,58 +3407,78 @@ path[fill="rgb(241,244,248)"] {
 }
 
  /* Agriculture slider */
-  .how-it-works__items.agriculture-slider {
+
+.how-it-works__items.agriculture-scroll-slider {
     position: relative;
-    display: block;
+    display: block !important;
     width: 100%;
-    max-width: calc(1040px + 10rem);
+    max-width: 1040px;
     min-width: 0;
     margin: 0 auto;
     cursor: grab;
-  }
+}
 
-  .agriculture-slider .slick-list {
+.agriculture-scroll-slider .slick-list {
     overflow: hidden !important;
     margin: 0 -5rem;
-    padding: 0 5rem 4rem 5rem !important;
+    padding: 4rem 5rem !important;
 
     -webkit-mask-image: linear-gradient(
-      to right,
-      transparent,
-      #000 4rem,
-      #000 calc(100% - 4rem),
-      transparent
+        to right,
+        transparent,
+        #000 4rem,
+        #000 calc(100% - 4rem),
+        transparent
     );
 
     mask-image: linear-gradient(
-      to right,
-      transparent,
-      #000 4rem,
-      #000 calc(100% - 4rem),
-      transparent
+        to right,
+        transparent,
+        #000 4rem,
+        #000 calc(100% - 4rem),
+        transparent
     );
-  }
+}
 
-  .agriculture-slider .slick-list.dragging {
+.agriculture-scroll-slider .slick-list.dragging {
     cursor: grabbing;
-  }
+}
 
-  .agriculture-slider .slick-track {
+.agriculture-scroll-slider .slick-track {
     display: flex !important;
     align-items: stretch;
-  }
+}
 
-  .agriculture-slider .how-it-works-item.slick-slide {
+.agriculture-scroll-slider .how-it-works-item.slick-slide {
     display: flex !important;
     flex-shrink: 0;
-    height: auto;
+    height: 100%;
     margin: 0 5rem;
     box-sizing: border-box;
     user-select: none;
-  }
+}
 
-  /* Pagination */
-  .agriculture-slider .slick-dots {
+.agriculture-scroll-slider img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+/* Desktop interaction */
+@media (min-width: 992px) {
+    .agriculture-scroll-slider .how-it-works-item {
+        cursor: grab;
+    }
+
+    .agriculture-scroll-slider .slick-list:active,
+    .agriculture-scroll-slider .slick-list.dragging,
+    .agriculture-scroll-slider .slick-list.dragging
+    .how-it-works-item {
+        cursor: grabbing;
+    }
+}
+
+/* Pagination */
+.agriculture-scroll-slider .slick-dots {
     position: absolute;
     right: 0;
     bottom: 0;
@@ -3470,18 +3490,18 @@ path[fill="rgb(241,244,248)"] {
     gap: 1.2rem;
     padding: 0;
     margin: 0;
-    list-style-type: none;
-  }
+    list-style: none;
+}
 
-  .agriculture-slider .slick-dots li {
+.agriculture-scroll-slider .slick-dots li {
     position: relative;
-    width: 0.8rem;
-    height: 0.8rem;
+    width: .8rem;
+    height: .8rem;
     padding: 0;
     margin: 0;
-  }
+}
 
-  .agriculture-slider .slick-dots li button {
+.agriculture-scroll-slider .slick-dots li button {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -3492,46 +3512,47 @@ path[fill="rgb(241,244,248)"] {
     border-radius: 50%;
     font-size: 0;
     cursor: pointer;
-  }
+    transition: background .3s ease;
+}
 
-  .agriculture-slider .slick-dots li.slick-active button {
+.agriculture-scroll-slider .slick-dots li.slick-active button {
     background: #37cc8f;
-  }
+}
 
-  /* Tablet */
-  @media (max-width: 767px) {
-    .agriculture-slider .slick-list {
-      margin: 0 -3rem;
-      padding: 0 1.5rem 3rem 1.5rem !important;
+/* Tablet */
+@media (max-width: 767px) {
+    .agriculture-scroll-slider .slick-list {
+        margin: 0 -3rem;
+        padding: 3rem 1.5rem !important;
 
-      -webkit-mask-image: linear-gradient(
-        to right,
-        transparent,
-        #000 3rem,
-        #000 calc(100% - 3rem),
-        transparent
-      );
+        -webkit-mask-image: linear-gradient(
+            to right,
+            transparent,
+            #000 3rem,
+            #000 calc(100% - 3rem),
+            transparent
+        );
 
-      mask-image: linear-gradient(
-        to right,
-        transparent,
-        #000 3rem,
-        #000 calc(100% - 3rem),
-        transparent
-      );
+        mask-image: linear-gradient(
+            to right,
+            transparent,
+            #000 3rem,
+            #000 calc(100% - 3rem),
+            transparent
+        );
     }
 
-    .agriculture-slider .how-it-works-item.slick-slide {
-      margin: 0 1.5rem;
-      height: 100%;
+    .agriculture-scroll-slider .how-it-works-item.slick-slide {
+        margin: 0 1.5rem;
     }
-  }
+}
 
-  /* Mobile */
-  @media (max-width: 479px) {
-    .agriculture-slider .slick-list {
-      padding-bottom: 3rem !important;
+/* Mobile */
+@media (max-width: 479px) {
+    .agriculture-scroll-slider .slick-list {
+        padding-top: 2rem !important;
+        padding-bottom: 3rem !important;
     }
-  }
+}
 
 /*# sourceMappingURL=app.css.map */
