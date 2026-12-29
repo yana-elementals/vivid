@@ -2967,6 +2967,7 @@ template {
 
 .header-nav__item--menu-industries.is-active img, .header-nav__item--menu-1.is-active img{
     transform: rotate(180deg);
+    filter: brightness(0.2);
 }
 
 .reproduction__after .w-embed {
